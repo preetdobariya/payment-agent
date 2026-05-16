@@ -1,0 +1,1 @@
+from extraction.merge import merge_extracted_slots
